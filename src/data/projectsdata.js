@@ -42,4 +42,16 @@ export const projects = [
     ],
     links: { github: "https://github.com/shivansigdel/Filmly" },
   },
+  {
+    title: "Gib — Regional Language Guessing Game",
+    blurb:
+      "iOS 17+ language guessing game where players use map clues, AI hints, and Azure Text-to-Speech narration to identify regional 'gibberish' each round.",
+    tech: ["Swift", "Xcode 16", "Firebase", "OpenAI", "Azure TTS", "UIKit"],
+    highlights: [
+      "Implemented single-player difficulty tiers plus real-time multiplayer matches with synchronized prompts, scoring, and invites.",
+      "Built a regional generator that blends ChatGPT prompts with Azure SSML voices so every round includes fresh text and audio clues.",
+      "Shipped Firebase-backed authentication, friends graph, profiles, and leaderboards with live presence indicators and theme controls.",
+    ],
+    links: { github: "https://github.com/shivansigdel/Gib" },
+  },
 ];
