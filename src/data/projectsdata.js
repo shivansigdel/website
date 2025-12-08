@@ -5,9 +5,9 @@
 /** @type {Project[]} */
 export const projects = [
   {
-    title: "Gib — Regional Language Guessing Game",
+    title: "Gibber — Regional Language Guessing Game",
     blurb:
-      "iOS 17+ language guessing game where players use map clues, AI hints, and Azure Text-to-Speech narration to identify regional 'gibberish' each round.",
+      "iOS 17+ language guessing game where map clues and AI hints help you spot real dialects while dynamic 'gibberish' phrases (text + Azure narration) try to throw you off every round.",
     tech: ["Swift", "Xcode 16", "Firebase", "OpenAI", "Azure TTS", "UIKit"],
     highlights: [
       "Implemented single-player difficulty tiers plus real-time multiplayer matches with synchronized prompts, scoring, and invites.",
