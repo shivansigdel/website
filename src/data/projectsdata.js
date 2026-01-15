@@ -5,6 +5,18 @@
 /** @type {Project[]} */
 export const projects = [
   {
+    title: "Youth Sports Science Institute (J.P. Morgan Hackathon)",
+    blurb:
+      "Full-stack platform built for a J.P. Morgan hackathon: youth sports/STEM events with interactive calendar, RSVP/attendance, profiles, leaderboard, and sports tech news.",
+    tech: ["Next.js 14", "React", "TailwindCSS", "Node.js", "Express", "MongoDB"],
+    highlights: [
+      "Built event lifecycle: create, edit, join, RSVP, and capacity tracking with MongoDB/Mongoose.",
+      "Role-aware UX with calendar editing for creators, RSVP modal for attendees, and profile/leaderboard views.",
+      "Sidebar pulls curated and live sports-tech news to keep the experience fresh and engaging."
+    ],
+    links: { github: "https://github.com/cfgtexas25/Team-25" },
+  },
+  
     title: "Gibber — Regional Language Guessing Game",
     blurb:
       "iOS 17+ language guessing game where map clues and AI hints help you spot real dialects while dynamic 'gibberish' phrases (text + Azure narration) try to throw you off every round.",
@@ -52,6 +64,7 @@ export const projects = [
     ],
     links: {
       github: "https://github.com/shivansigdel/sigdle",
+      demo: "https://sigdle.netlify.app/",
     },
   },
 ];
