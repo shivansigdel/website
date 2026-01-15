@@ -16,7 +16,7 @@ export const projects = [
     ],
     links: { github: "https://github.com/cfgtexas25/Team-25" },
   },
-  
+  {
     title: "Gibber — Regional Language Guessing Game",
     blurb:
       "iOS 17+ language guessing game where map clues and AI hints help you spot real dialects while dynamic 'gibberish' phrases (text + Azure narration) try to throw you off every round.",
