@@ -35,16 +35,28 @@ export default function ProjectItem({ project }) {
         </ul>
       )}
 
-      {links.github && (
-        <div className="mt-4">
-          <a
-            className="underline"
-            href={links.github}
-            target="_blank"
-            rel="noreferrer"
-          >
-            GitHub
-          </a>
+      {(links.demo || links.github) && (
+        <div className="mt-4 flex gap-4">
+          {links.demo && (
+            <a
+              className="underline"
+              href={links.demo}
+              target="_blank"
+              rel="noreferrer"
+            >
+              Live Demo
+            </a>
+          )}
+          {links.github && (
+            <a
+              className="underline"
+              href={links.github}
+              target="_blank"
+              rel="noreferrer"
+            >
+              GitHub
+            </a>
+          )}
         </div>
       )}
     </article>
