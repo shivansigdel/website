@@ -23,7 +23,7 @@ export default function Education() {
               University of Texas at Austin — B.S. Computer Science
             </h3>
             <span className="text-sm text-base-content/70">
-              Expected December 2026
+              2022–2026
             </span>
           </div>
 
