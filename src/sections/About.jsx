@@ -5,7 +5,7 @@ export default function About() {
     <section id="about" className="scroll-mt-24 py-16">
       <div className="mx-auto max-w-4xl px-4 text-center">
         <img
-          src="/shivan.jpg"
+          src="/shivan.jpg?v=4"
           alt="Shivan Sigdel"
           className="mx-auto mb-6 size-48 sm:size-56 md:size-64 rounded-full object-cover ring-2 ring-base-300 shadow-sm"
           loading="lazy"
@@ -21,10 +21,8 @@ export default function About() {
         <p className="mt-6 text-base-content leading-relaxed">
           I’m a computer science student at the University of Texas at Austin
           with a passion for building efficient, scalable web applications and
-          exploring machine learning. I’m seeking a software engineering
-          internship where I can put my full-stack skills to work on real-world
-          challenges. When I’m not coding, I’m playing basketball, lifting at
-          the gym, or out for a run.
+          exploring machine learning. When I’m not coding, I’m playing
+          basketball, lifting at the gym, or out for a run.
         </p>
       </div>
     </section>

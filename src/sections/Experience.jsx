@@ -9,7 +9,7 @@ export default function Experience() {
     return new Date(Date.UTC(y, (m || 1) - 1, 1));
   };
 
-  const priority = new Set(["Lower Colorado River Authority"]);
+  const priority = new Set(["JPMorgan Chase & Co."]);
 
   const sorted = [...work].sort((a, b) => {
     const pa = priority.has(a.company) ? 0 : 1;

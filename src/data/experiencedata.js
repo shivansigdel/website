@@ -3,6 +3,27 @@
 /** @type {WorkItem[]} */
 export const work = [
   {
+    company: "JPMorgan Chase & Co.",
+    role: "Fall Academic Internship",
+    start: "2026-08",
+    end: null,
+    location: "Houston, TX",
+    highlights: [],
+    tech: [],
+  },
+  {
+    company: "JPMorgan Chase & Co.",
+    role: "Software Engineer Intern",
+    start: "2026-06",
+    end: "2026-08",
+    location: "Houston, TX",
+    highlights: [
+      "Built a read-only trade-support tool for a securities settlement platform exposing 40+ parameterized Oracle SQL diagnostics through a guarded runner enforcing SELECT-only access and Kerberos auth; designed a Python/Tkinter desktop GUI visualizing the end-to-end trade settlement pipeline across 7 tabs with per-trade drill-down validated against live production data.",
+      "Added a fleet-monitoring dashboard running 8 parameterized health checks for stuck trades, failed instructions, SWIFT NACKs, and batch-job status; optimized query performance by parallelizing independent database calls and adding lazy tab-loading, halving trade-load time from ~26s to ~12s on production.",
+    ],
+    tech: ["Python", "Tkinter", "Oracle SQL", "Kerberos"],
+  },
+  {
     company: "Lower Colorado River Authority",
     role: "Frontend Developer Intern",
     start: "2025-05",
