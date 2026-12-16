@@ -6,10 +6,13 @@ export const work = [
     company: "JPMorgan Chase & Co.",
     role: "Fall Academic Internship",
     start: "2026-08",
-    end: null,
+    end: "2026-12",
     location: "Houston, TX",
-    highlights: [],
-    tech: [],
+    highlights: [
+      "Upgraded Spring Boot services from Java 21 to 25, updating Maven dependencies, fixing compatibility issues, and validating builds through CI.",
+      "Remediated Raven and Snyk scan findings and deployed the fix release to UAT under change control, validating Oracle and IBM MQ message flows via Actuator health checks and startup logs.",
+    ],
+    tech: ["Java", "Spring Boot", "Maven", "Oracle", "IBM MQ", "Snyk"],
   },
   {
     company: "JPMorgan Chase & Co.",
