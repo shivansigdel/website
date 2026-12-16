@@ -26,14 +26,6 @@ export default function ExperienceItem({ item }) {
         </p>
       )}
 
-      {item.highlights?.length ? (
-        <ul className="mt-2 list-disc pl-5 text-base-content/80">
-          {item.highlights.map((h, i) => (
-            <li key={i}>{h}</li>
-          ))}
-        </ul>
-      ) : null}
-
       {item.tech?.length ? (
         <div className="mt-3 flex flex-wrap gap-2">
           {item.tech.map((t) => (

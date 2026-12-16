@@ -15,13 +15,14 @@ export default function About() {
           Shivan Sigdel
         </h1>
         <p className="mt-2 text-sm text-neutral-500">
-          CS @ UT Austin • Full-stack & ML
+          B.S. Computer Science, UT Austin ’26 • Full-stack & ML
         </p>
 
         <p className="mt-6 text-base-content leading-relaxed">
-          I’m a computer science student at the University of Texas at Austin
-          with a passion for building efficient, scalable web applications and
-          exploring machine learning. When I’m not coding, I’m playing
+          I’m a software engineer and a Computer Science graduate of the
+          University of Texas at Austin (Class of 2026), with a passion for
+          building efficient, scalable web applications and exploring machine
+          learning. When I’m not coding, I’m playing
           basketball, lifting at the gym, or out for a run.
         </p>
       </div>
